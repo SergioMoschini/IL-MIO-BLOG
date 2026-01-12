@@ -1,0 +1,23 @@
+body {
+  background-image: url(wp6978703-warhammer-necrons-wallpapers.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.green {
+  color: rgb(75, 255, 0);
+}
+.greenbox {
+  box-shadow: 1rem 1rem 1rem 1rem rgb(75, 255, 0);
+}
+
+.greenborder {
+  border: 2px solid rgb(75, 255, 0);
+}
+
+.btn-green {
+  background-color: rgb(75, 255, 0);
+  display: flex;
+  justify-self: center;
+  align-items: flex-end;
+}
